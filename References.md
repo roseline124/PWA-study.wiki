@@ -1,3 +1,0 @@
-- [google developer site](https://developers.google.com/web/ilt/pwa)
-- [MDN doc](https://developer.mozilla.org/en-US/docs/Web/Progressive_web_apps#Documentation)
-- [google code lab - first pwapp](https://codelabs.developers.google.com/codelabs/your-first-pwapp/#2)
